@@ -58,11 +58,7 @@ Facial-Expression-Detection-CNN
 ├── notebooks/
 ├── src/
 ├── images/
-├── train.py
-├── predict.py
 ├── main.py
-├── requirements.txt
-├── haarcascade_frontalface_default.xml
 └── README.md
 ```
 
@@ -162,15 +158,6 @@ Through this project, I gained hands-on experience with:
 * Implement advanced architectures such as Transfer Learning
 * Build REST APIs for real-time emotion detection services
 
----
-
-## Screenshots
-
-Add screenshots of:
-
-* Webcam detection interface
-* Emotion prediction results
-* Training accuracy and loss graphs
 
 ---
 
